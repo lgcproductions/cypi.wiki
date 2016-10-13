@@ -13,5 +13,8 @@ Welcome to the Cypi wiki!
 # [**Getting Started**](https://github.com/lgcproductions/cypi/wiki)
 * [Home](Home)
 
-# Build Instruction
+# Build Instructions
 * [RGB LED](Tri LED)
+
+# Software Instructions
+* [Raspberry Pi]
