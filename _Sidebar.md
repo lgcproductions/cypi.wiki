@@ -1,16 +1,16 @@
 #Cypi Wiki#
 
-![retropie](https://cloud.githubusercontent.com/assets/10035308/11631694/6fa8e356-9cc0-11e5-8bce-4b8305f0fe8f.png)
+![cypi](https://scontent-lhr3-1.xx.fbcdn.net/v/t1.0-9/11403357_1593871814234354_6842444040800814625_n.jpg?oh=e7d45a9179f6bcc6d02448f054691243&oe=586F213E)
 ***
 
 | Current Version|
 | :---: |
-| [**4.0**](https://retropie.org.uk/download/) |
+| [**0.1**](https://www.facebook.com/cypitherobot/) |
 |[Changelog](Changelogs)|
 
-Welcome to the RetroPie-Setup wiki!
+Welcome to the Cypi wiki!
 
-This wiki is supposed to be created by the users of the RetroPie setup script. Everyone can contribute to it!
+Everyone can contribute to this wiki!
 
 # Getting Started
 * [Home](Home)
