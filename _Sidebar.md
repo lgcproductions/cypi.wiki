@@ -17,4 +17,4 @@ Welcome to the Cypi wiki!
 * [RGB LED](Tri LED)
 
 # Software Instructions
-* [Raspberry Pi]
+* [Raspberry Pi](Raspberry Pi)
