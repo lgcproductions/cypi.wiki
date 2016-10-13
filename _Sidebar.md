@@ -12,5 +12,8 @@ Welcome to the Cypi wiki!
 
 Everyone can contribute to this wiki!
 
-# Getting Started
+# [**Getting Started**](https://github.com/lgcproductions/cypi/wiki)
 * [Home](Home)
+
+# [Build Instruction]
+* [RGB LED](Tri LED)
