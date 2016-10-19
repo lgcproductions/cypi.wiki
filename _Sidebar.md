@@ -1,6 +1,6 @@
 #Cypi Wiki#
 
-![cypi](https://scontent-lhr3-1.xx.fbcdn.net/v/t1.0-9/11403357_1593871814234354_6842444040800814625_n.jpg?oh=e7d45a9179f6bcc6d02448f054691243&oe=586F213E)
+![cypi](https://scontent-lhr3-1.xx.fbcdn.net/v/t1.0-9/14695526_1774477756173758_3252861747367206723_n.jpg?oh=a53becafc07652dc95f495847fdebe7a&oe=58A523E3)
 ***
 
 | Current Version|
