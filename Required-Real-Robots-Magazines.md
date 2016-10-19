@@ -1,3 +1,4 @@
-Magazines 1-4
+Magazines 1-7, 10 - 12, 17, 53 (power box)
 
-Rest coming soon. 
+Possibly
+24 - IR sensor
