@@ -15,3 +15,4 @@ Welcome to the Cypi wiki!
 
 # Software Instructions
 * [Raspberry Pi](Raspberry Pi)
+* [Required Libraries](Required Python Libraries)
