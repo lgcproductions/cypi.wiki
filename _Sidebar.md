@@ -11,6 +11,7 @@ Welcome to the Cypi wiki!
 
 # [**Build Instructions**](https://github.com/lgcproductions/cypi/wiki)
 * [Parts](Parts)
+* [Magazine Parts](Required Real Robots Magazines)
 * [RGB LED](Tri LED)
 
 # Software Instructions
