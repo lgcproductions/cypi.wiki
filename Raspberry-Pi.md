@@ -16,3 +16,7 @@ Edit your /boot/config.txt file and uncomment out.
 Then add to the end of dtoverlay=lirc-rpi remember the comma at the start. 
 
     ,gpio_in_pin=26
+
+
+For more info on how to configure a different IR remote please view -
+https://www.modmypi.com/blog/raspberry-pis-remotes-ir-receivers
