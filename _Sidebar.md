@@ -5,7 +5,7 @@
 
 | Current Version|
 | :---: |
-| [**0.1**](https://www.facebook.com/cypitherobot/) |
+| [**0.2**](https://www.facebook.com/cypitherobot/) |
 
 Welcome to the Cypi wiki!
 
