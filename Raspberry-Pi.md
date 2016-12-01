@@ -1,5 +1,11 @@
 Coming Soon!
 
+###Setting up SSH
+
+https://www.raspberrypi.org/blog/#a-security-update-for-raspbian-pixel
+
+
+
 ###Setting Up LIRC.
 
 Below works, I just need to make it look more pretty on this wiki.
