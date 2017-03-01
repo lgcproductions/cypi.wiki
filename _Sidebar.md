@@ -5,7 +5,7 @@
 
 | Current Version|
 | :---: |
-| [**0.2**](https://www.facebook.com/cypitherobot/) |
+| [**0.3**](https://www.facebook.com/cypitherobot/) |
 
 Welcome to the Cypi wiki!
 
@@ -13,6 +13,7 @@ Welcome to the Cypi wiki!
 * [Parts](Parts)
 * [Magazine Parts](Required Real Robots Magazines)
 * [RGB LED](Tri LED)
+* [Remote Control](Remote Control)
 
 # Software Instructions
 * [Raspberry Pi](Raspberry Pi)
