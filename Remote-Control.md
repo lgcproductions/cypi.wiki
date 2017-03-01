@@ -1,0 +1,41 @@
+# Hardware side
+nrf24l01 x 2
+
+# Software Side
+
+### Install the raspberry pi dependancies
+
+    sudo apt-get update
+    sudo apt-get install python-dev
+    sudo apt-get install python-rpi.gpio
+    
+    #add this two modules: i2c-bcm2708 i2c-dev
+    sudo nano /etc/modules 
+    
+    sudo apt-get install python-smbus
+    sudo apt-get install i2c-tools
+    
+    # do COMMENT the lines with spi and i2c modules
+    sudo nano /etc/modprobe.d/raspi-blacklist.conf
+
+### install Node.js
+    sudo apt-get install nodejs
+
+
+If you receive the below error then simply follow these steps.
+
+    remote.cpp: In function ‘int main(int, char**)’:
+    remote.cpp:98:12: error: ‘sleep’ was not declared in this scope
+    sleep(1);
+    ^
+    Makefile:28: recipe for target 'remote' failed
+    make: *** [remote] Error 1
+
+### Step One, Edit remote.cpp
+    sudo nano remote.cpp
+
+### Step Two, Adding extra code.
+
+Add the below code to the head portion of the file
+
+    #include <unistd.h>
