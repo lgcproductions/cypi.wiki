@@ -58,3 +58,9 @@ Add the below code to the head portion of the file
 http://hack.lenotta.com/arduino-raspberry-pi-switching-light-with-nrf24l01/
 
 http://invent.module143.com/daskal_tutorial/rpi-3-tutorial-13-wireless-pi-to-pi-python-communication-with-nrf24l01/
+
+https://www.raspberrypi.org/forums/viewtopic.php?f=45&t=85504
+
+http://tmrh20.github.io/RF24/RPi.html
+
+https://github.com/TMRh20/RF24/blob/master/examples_linux/gettingstarted.cpp
