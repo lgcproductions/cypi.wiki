@@ -21,6 +21,19 @@ nrf24l01 x 2
 ### install Node.js
     sudo apt-get install nodejs
 
+## Install the Library for the pi
+    #install git
+    sudo apt-get install git
+    #move to home
+    cd ~
+    #clone the RF24 repos from edoardoo's github fork
+    git clone https://github.com/edoardoo/RF24RaspberryCommunicator.git
+
+    #retrieve the RF24 libs
+    cd ~/RF24RaspberryCommunicator/
+    git submodule init
+    git submodule update
+
 
 If you receive the below error then simply follow these steps.
 
