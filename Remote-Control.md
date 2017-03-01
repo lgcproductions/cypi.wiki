@@ -52,3 +52,7 @@ If you receive the below error then simply follow these steps.
 Add the below code to the head portion of the file
 
     #include <unistd.h>
+
+### additional notes and links
+
+http://hack.lenotta.com/arduino-raspberry-pi-switching-light-with-nrf24l01/
