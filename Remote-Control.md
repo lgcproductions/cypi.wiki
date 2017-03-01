@@ -56,3 +56,5 @@ Add the below code to the head portion of the file
 ### additional notes and links
 
 http://hack.lenotta.com/arduino-raspberry-pi-switching-light-with-nrf24l01/
+
+http://invent.module143.com/daskal_tutorial/rpi-3-tutorial-13-wireless-pi-to-pi-python-communication-with-nrf24l01/
