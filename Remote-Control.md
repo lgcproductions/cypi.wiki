@@ -1,3 +1,11 @@
+ git clone https://github.com/jpbarraca/pynrf24.git
+ cd pynrf24
+ sudo python setup.py install
+
+(possible isnatll code) sudo pip install -e git+https://github.com/jpbarraca/pynrf24.git#egg=nrf24
+
+
+
 # Hardware side
 nrf24l01 x 2
 
