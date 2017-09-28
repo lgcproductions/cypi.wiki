@@ -26,3 +26,7 @@ Then add to the end of dtoverlay=lirc-rpi remember the comma at the start.
 
 For more info on how to configure a different IR remote please view -
 https://www.modmypi.com/blog/raspberry-pis-remotes-ir-receivers
+
+JONNY FIVE
+
+https://github.com/rwaldron/johnny-five/wiki/Getting-started-with-Raspberry-Pi-node-red-and-IoT
