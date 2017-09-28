@@ -30,3 +30,5 @@ https://www.modmypi.com/blog/raspberry-pis-remotes-ir-receivers
 JONNY FIVE
 
 https://github.com/rwaldron/johnny-five/wiki/Getting-started-with-Raspberry-Pi-node-red-and-IoT
+
+https://nodered.org/docs/hardware/raspberrypi
