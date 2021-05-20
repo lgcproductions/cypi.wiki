@@ -26,3 +26,7 @@ Shutdown your Pi.
 sudo shutdown -h now
 
 Plug in your WiFi dongle, and power the Pi back up. Your Pi should automatically now connect to your network!
+
+
+using millis() for timing
+https://learn.adafruit.com/multi-tasking-the-arduino-part-1/using-millis-for-timing
