@@ -12,3 +12,9 @@ http://www.raspberrypi-spy.co.uk/2013/02/nintendo-wii-remote-python-and-the-rasp
 After installing the wiimote run
 
     sudo apt-get install python-lirc
+
+IF YOU GET ANY OF THESE ERRORS
+
+"VM is only supported on ARMv7+ "
+
+# apt-get install openjdk-8-jre-headless openjdk-8-jre
