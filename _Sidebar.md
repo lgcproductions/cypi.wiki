@@ -9,15 +9,14 @@
 
 Welcome to the Cypi wiki!
 
-# [**Build Instructions**](https://github.com/lgcproductions/cypi/wiki)
-* [Parts](Parts)
-* [Magazine Parts](Required Real Robots Magazines)
-* [RGB LED](Tri LED)
-* [Remote Control](Remote Control)
+# [**BOM**](https://github.com/lgcproductions/cypi/wiki)
+* [Electronic](electronics)
+* [Hardware](hardware)
+* [Miscellaneous](miscellaneous)
 
 # Software Instructions
-* [Raspberry Pi](Raspberry Pi)
-* [Required Libraries](Required Python Libraries)
+* [Coming Soon](Coming Soon)
+* [Coming Soon](Coming Soon)
 
 # Other
-* [Cypi PinOut Diagram](Cypi Pin Out)
+* [Coming Soon](Coming Soon)
